@@ -1,5 +1,4 @@
 
-```markdown
 # 🎧 PDF Audio Reader App
 
 This project allows you to **upload a PDF file**, **extract its text**, and then **listen to it as audio** directly in your browser.  
