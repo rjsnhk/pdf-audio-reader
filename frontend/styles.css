@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7fafc;
+  color: #111827;
+  padding: 20px;
+}
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.uploader {
+  display:flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+#status { font-size: 0.95rem; color:#374151; }
+.transcript {
+  min-height: 200px;
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  white-space: pre-wrap;
+  overflow: auto;
+  background: #fafafa;
+  border-radius: 6px;
+}
+.controls {
+  display:flex;
+  gap:10px;
+  align-items:center;
+  margin: 12px 0;
+  flex-wrap:wrap;
+}
+.controls label {
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+button {
+  padding: 8px 12px;
+  border-radius:6px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor:pointer;
+}
+button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+input[type="file"] {
+  padding: 6px;
+}
